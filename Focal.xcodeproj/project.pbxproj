@@ -3,7 +3,7 @@
 	archiveVersion = 1;
 	classes = {
 	};
-	objectVersion = 56;
+	objectVersion = 70;
 	objects = {
 
 /* Begin PBXBuildFile section */
@@ -32,6 +32,7 @@
 		9F5D34082BAA0AC40049100C /* NotificationDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9F5D34072BAA0AC40049100C /* NotificationDelegate.swift */; };
 		9F64DF2C2BD13E8C005C4C0A /* SkipButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9F64DF2B2BD13E8C005C4C0A /* SkipButton.swift */; };
 		9F64DF2D2BD13E8C005C4C0A /* SkipButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9F64DF2B2BD13E8C005C4C0A /* SkipButton.swift */; };
+		9F69814D2E0BD54600D96D45 /* Focal watchOS Watch App.app in Embed Watch Content */ = {isa = PBXBuildFile; fileRef = 9F69812C2E0BD54300D96D45 /* Focal watchOS Watch App.app */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 		9F6D48DB2BB59A0300FB7D23 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9F6D48DA2BB59A0300FB7D23 /* AppDelegate.swift */; };
 		9F82EF2E2D18B92C007A452A /* EditableTimerLabel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9F82EF2D2D18B92C007A452A /* EditableTimerLabel.swift */; };
 		9F82EF2F2D18B92C007A452A /* EditableTimerLabel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9F82EF2D2D18B92C007A452A /* EditableTimerLabel.swift */; };
@@ -117,6 +118,27 @@
 			remoteGlobalIDString = 9F30538E2BB5E9B6006B8090;
 			remoteInfo = TimerWidgetExtension;
 		};
+		9F6981392E0BD54600D96D45 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 9F954AEF2B9F3BCC00A8D5FA /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 9F69812B2E0BD54300D96D45;
+			remoteInfo = "Focal watchOS Watch App";
+		};
+		9F6981432E0BD54600D96D45 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 9F954AEF2B9F3BCC00A8D5FA /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 9F69812B2E0BD54300D96D45;
+			remoteInfo = "Focal watchOS Watch App";
+		};
+		9F69814A2E0BD54600D96D45 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 9F954AEF2B9F3BCC00A8D5FA /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 9F69812B2E0BD54300D96D45;
+			remoteInfo = "Focal watchOS Watch App";
+		};
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXCopyFilesBuildPhase section */
@@ -129,6 +151,17 @@
 				9F30539F2BB5E9B8006B8090 /* TimerWidgetExtension.appex in Embed Foundation Extensions */,
 			);
 			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9F69814C2E0BD54600D96D45 /* Embed Watch Content */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "$(CONTENTS_FOLDER_PATH)/Watch";
+			dstSubfolderSpec = 16;
+			files = (
+				9F69814D2E0BD54600D96D45 /* Focal watchOS Watch App.app in Embed Watch Content */,
+			);
+			name = "Embed Watch Content";
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXCopyFilesBuildPhase section */
@@ -154,6 +187,9 @@
 		9F5D34042BAA080D0049100C /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
 		9F5D34072BAA0AC40049100C /* NotificationDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationDelegate.swift; sourceTree = "<group>"; };
 		9F64DF2B2BD13E8C005C4C0A /* SkipButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SkipButton.swift; sourceTree = "<group>"; };
+		9F69812C2E0BD54300D96D45 /* Focal watchOS Watch App.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Focal watchOS Watch App.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		9F6981382E0BD54600D96D45 /* Focal watchOS Watch AppTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Focal watchOS Watch AppTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		9F6981422E0BD54600D96D45 /* Focal watchOS Watch AppUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Focal watchOS Watch AppUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
 		9F6D48DA2BB59A0300FB7D23 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
 		9F82EF2D2D18B92C007A452A /* EditableTimerLabel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EditableTimerLabel.swift; sourceTree = "<group>"; };
 		9F83A67C2BAB5742004A6E6A /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
@@ -195,6 +231,12 @@
 		9FDB9E712BCD24E400E6BA19 /* NotificationSound.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationSound.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		9F69812D2E0BD54300D96D45 /* Focal watchOS Watch App */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = "Focal watchOS Watch App"; sourceTree = "<group>"; };
+		9F69813B2E0BD54600D96D45 /* Focal watchOS Watch AppTests */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = "Focal watchOS Watch AppTests"; sourceTree = "<group>"; };
+		9F6981452E0BD54600D96D45 /* Focal watchOS Watch AppUITests */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = "Focal watchOS Watch AppUITests"; sourceTree = "<group>"; };
+/* End PBXFileSystemSynchronizedRootGroup section */
+
 /* Begin PBXFrameworksBuildPhase section */
 		9F30538C2BB5E9B6006B8090 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
@@ -210,6 +252,27 @@
 			buildActionMask = 2147483647;
 			files = (
 				9FF6FCEB2BD2774100E97D49 /* ConfettiSwiftUI in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9F6981292E0BD54300D96D45 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9F6981352E0BD54600D96D45 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9F69813F2E0BD54600D96D45 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -301,6 +364,9 @@
 				9F954AF92B9F3BCC00A8D5FA /* Focal */,
 				9F5D33E82BA9B9D40049100C /* Focal iOS */,
 				9F3053952BB5E9B6006B8090 /* TimerWidget */,
+				9F69812D2E0BD54300D96D45 /* Focal watchOS Watch App */,
+				9F69813B2E0BD54600D96D45 /* Focal watchOS Watch AppTests */,
+				9F6981452E0BD54600D96D45 /* Focal watchOS Watch AppUITests */,
 				9F3053902BB5E9B6006B8090 /* Frameworks */,
 				9F954AF82B9F3BCC00A8D5FA /* Products */,
 			);
@@ -312,6 +378,9 @@
 				9F954AF72B9F3BCC00A8D5FA /* Focal.app */,
 				9F5D33E72BA9B9D30049100C /* Focal.app */,
 				9F30538F2BB5E9B6006B8090 /* TimerWidgetExtension.appex */,
+				9F69812C2E0BD54300D96D45 /* Focal watchOS Watch App.app */,
+				9F6981382E0BD54600D96D45 /* Focal watchOS Watch AppTests.xctest */,
+				9F6981422E0BD54600D96D45 /* Focal watchOS Watch AppUITests.xctest */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -382,11 +451,13 @@
 				9F5D33E42BA9B9D30049100C /* Frameworks */,
 				9F5D33E52BA9B9D30049100C /* Resources */,
 				9F3053A02BB5E9B8006B8090 /* Embed Foundation Extensions */,
+				9F69814C2E0BD54600D96D45 /* Embed Watch Content */,
 			);
 			buildRules = (
 			);
 			dependencies = (
 				9F30539E2BB5E9B8006B8090 /* PBXTargetDependency */,
+				9F69814B2E0BD54600D96D45 /* PBXTargetDependency */,
 			);
 			name = "Focal iOS";
 			packageProductDependencies = (
@@ -395,6 +466,74 @@
 			productName = "Focal iOS";
 			productReference = 9F5D33E72BA9B9D30049100C /* Focal.app */;
 			productType = "com.apple.product-type.application";
+		};
+		9F69812B2E0BD54300D96D45 /* Focal watchOS Watch App */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 9F6981542E0BD54600D96D45 /* Build configuration list for PBXNativeTarget "Focal watchOS Watch App" */;
+			buildPhases = (
+				9F6981282E0BD54300D96D45 /* Sources */,
+				9F6981292E0BD54300D96D45 /* Frameworks */,
+				9F69812A2E0BD54300D96D45 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				9F69812D2E0BD54300D96D45 /* Focal watchOS Watch App */,
+			);
+			name = "Focal watchOS Watch App";
+			packageProductDependencies = (
+			);
+			productName = "Focal watchOS Watch App";
+			productReference = 9F69812C2E0BD54300D96D45 /* Focal watchOS Watch App.app */;
+			productType = "com.apple.product-type.application";
+		};
+		9F6981372E0BD54600D96D45 /* Focal watchOS Watch AppTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 9F6981552E0BD54600D96D45 /* Build configuration list for PBXNativeTarget "Focal watchOS Watch AppTests" */;
+			buildPhases = (
+				9F6981342E0BD54600D96D45 /* Sources */,
+				9F6981352E0BD54600D96D45 /* Frameworks */,
+				9F6981362E0BD54600D96D45 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				9F69813A2E0BD54600D96D45 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				9F69813B2E0BD54600D96D45 /* Focal watchOS Watch AppTests */,
+			);
+			name = "Focal watchOS Watch AppTests";
+			packageProductDependencies = (
+			);
+			productName = "Focal watchOS Watch AppTests";
+			productReference = 9F6981382E0BD54600D96D45 /* Focal watchOS Watch AppTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		9F6981412E0BD54600D96D45 /* Focal watchOS Watch AppUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 9F6981562E0BD54600D96D45 /* Build configuration list for PBXNativeTarget "Focal watchOS Watch AppUITests" */;
+			buildPhases = (
+				9F69813E2E0BD54600D96D45 /* Sources */,
+				9F69813F2E0BD54600D96D45 /* Frameworks */,
+				9F6981402E0BD54600D96D45 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				9F6981442E0BD54600D96D45 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				9F6981452E0BD54600D96D45 /* Focal watchOS Watch AppUITests */,
+			);
+			name = "Focal watchOS Watch AppUITests";
+			packageProductDependencies = (
+			);
+			productName = "Focal watchOS Watch AppUITests";
+			productReference = 9F6981422E0BD54600D96D45 /* Focal watchOS Watch AppUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
 		};
 		9F954AF62B9F3BCC00A8D5FA /* Focal */ = {
 			isa = PBXNativeTarget;
@@ -424,7 +563,7 @@
 			isa = PBXProject;
 			attributes = {
 				BuildIndependentTargetsInParallel = 1;
-				LastSwiftUpdateCheck = 1530;
+				LastSwiftUpdateCheck = 1640;
 				LastUpgradeCheck = 1620;
 				TargetAttributes = {
 					9F30538E2BB5E9B6006B8090 = {
@@ -432,6 +571,17 @@
 					};
 					9F5D33E62BA9B9D30049100C = {
 						CreatedOnToolsVersion = 15.3;
+					};
+					9F69812B2E0BD54300D96D45 = {
+						CreatedOnToolsVersion = 16.4;
+					};
+					9F6981372E0BD54600D96D45 = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = 9F69812B2E0BD54300D96D45;
+					};
+					9F6981412E0BD54600D96D45 = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = 9F69812B2E0BD54300D96D45;
 					};
 					9F954AF62B9F3BCC00A8D5FA = {
 						CreatedOnToolsVersion = 15.3;
@@ -458,6 +608,9 @@
 				9F954AF62B9F3BCC00A8D5FA /* Focal */,
 				9F5D33E62BA9B9D30049100C /* Focal iOS */,
 				9F30538E2BB5E9B6006B8090 /* TimerWidgetExtension */,
+				9F69812B2E0BD54300D96D45 /* Focal watchOS Watch App */,
+				9F6981372E0BD54600D96D45 /* Focal watchOS Watch AppTests */,
+				9F6981412E0BD54600D96D45 /* Focal watchOS Watch AppUITests */,
 			);
 		};
 /* End PBXProject section */
@@ -507,6 +660,27 @@
 				9FDB9E6C2BCD23CA00E6BA19 /* Fourths.wav in Resources */,
 				9FDB9E512BCD18E100E6BA19 /* Ding2.wav in Resources */,
 				9FDB9E4F2BCD18E100E6BA19 /* Ding.wav in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9F69812A2E0BD54300D96D45 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9F6981362E0BD54600D96D45 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9F6981402E0BD54600D96D45 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -579,6 +753,27 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		9F6981282E0BD54300D96D45 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9F6981342E0BD54600D96D45 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9F69813E2E0BD54600D96D45 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		9F954AF32B9F3BCC00A8D5FA /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -609,6 +804,21 @@
 			isa = PBXTargetDependency;
 			target = 9F30538E2BB5E9B6006B8090 /* TimerWidgetExtension */;
 			targetProxy = 9F30539D2BB5E9B8006B8090 /* PBXContainerItemProxy */;
+		};
+		9F69813A2E0BD54600D96D45 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 9F69812B2E0BD54300D96D45 /* Focal watchOS Watch App */;
+			targetProxy = 9F6981392E0BD54600D96D45 /* PBXContainerItemProxy */;
+		};
+		9F6981442E0BD54600D96D45 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 9F69812B2E0BD54300D96D45 /* Focal watchOS Watch App */;
+			targetProxy = 9F6981432E0BD54600D96D45 /* PBXContainerItemProxy */;
+		};
+		9F69814B2E0BD54600D96D45 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 9F69812B2E0BD54300D96D45 /* Focal watchOS Watch App */;
+			targetProxy = 9F69814A2E0BD54600D96D45 /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
 
@@ -746,6 +956,147 @@
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
 				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		9F69814E2E0BD54600D96D45 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 335PJS6A82;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Focal watchOS";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = "niekvdpas.Focal-iOS2024";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "niekvdpas.Focal-iOS2024.watchkitapp";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 11.5;
+			};
+			name = Debug;
+		};
+		9F69814F2E0BD54600D96D45 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 335PJS6A82;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Focal watchOS";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = "niekvdpas.Focal-iOS2024";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "niekvdpas.Focal-iOS2024.watchkitapp";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				VALIDATE_PRODUCT = YES;
+				WATCHOS_DEPLOYMENT_TARGET = 11.5;
+			};
+			name = Release;
+		};
+		9F6981502E0BD54600D96D45 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 335PJS6A82;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "niekvdpas.Focal-watchOS-Watch-AppTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Focal watchOS Watch App.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Focal watchOS Watch App";
+				WATCHOS_DEPLOYMENT_TARGET = 11.5;
+			};
+			name = Debug;
+		};
+		9F6981512E0BD54600D96D45 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 335PJS6A82;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "niekvdpas.Focal-watchOS-Watch-AppTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Focal watchOS Watch App.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Focal watchOS Watch App";
+				VALIDATE_PRODUCT = YES;
+				WATCHOS_DEPLOYMENT_TARGET = 11.5;
+			};
+			name = Release;
+		};
+		9F6981522E0BD54600D96D45 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 335PJS6A82;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "niekvdpas.Focal-watchOS-Watch-AppUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				TEST_TARGET_NAME = "Focal watchOS Watch App";
+				WATCHOS_DEPLOYMENT_TARGET = 11.5;
+			};
+			name = Debug;
+		};
+		9F6981532E0BD54600D96D45 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 335PJS6A82;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "niekvdpas.Focal-watchOS-Watch-AppUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				TEST_TARGET_NAME = "Focal watchOS Watch App";
+				VALIDATE_PRODUCT = YES;
+				WATCHOS_DEPLOYMENT_TARGET = 11.5;
 			};
 			name = Release;
 		};
@@ -952,6 +1303,33 @@
 			buildConfigurations = (
 				9F5D33F22BA9B9D50049100C /* Debug */,
 				9F5D33F32BA9B9D50049100C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		9F6981542E0BD54600D96D45 /* Build configuration list for PBXNativeTarget "Focal watchOS Watch App" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9F69814E2E0BD54600D96D45 /* Debug */,
+				9F69814F2E0BD54600D96D45 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		9F6981552E0BD54600D96D45 /* Build configuration list for PBXNativeTarget "Focal watchOS Watch AppTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9F6981502E0BD54600D96D45 /* Debug */,
+				9F6981512E0BD54600D96D45 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		9F6981562E0BD54600D96D45 /* Build configuration list for PBXNativeTarget "Focal watchOS Watch AppUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9F6981522E0BD54600D96D45 /* Debug */,
+				9F6981532E0BD54600D96D45 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
