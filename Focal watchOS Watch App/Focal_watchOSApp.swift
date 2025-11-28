@@ -11,7 +11,12 @@ import SwiftUI
 struct Focal_watchOS_Watch_AppApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            ZStack {
+                TimerView()
+//                    .environmentObject(settingsManager)
+                    .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .center)
+            }
+            .background(Color("AppRed"))
         }
     }
 }

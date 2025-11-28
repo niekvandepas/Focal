@@ -231,8 +231,18 @@
 		9FDB9E712BCD24E400E6BA19 /* NotificationSound.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationSound.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		9FF175982E0F3FB700E054C8 /* PBXFileSystemSynchronizedBuildFileExceptionSet */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				TimerButtons.swift,
+			);
+			target = 9F6981412E0BD54600D96D45 /* Focal watchOS Watch AppUITests */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
 /* Begin PBXFileSystemSynchronizedRootGroup section */
-		9F69812D2E0BD54300D96D45 /* Focal watchOS Watch App */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = "Focal watchOS Watch App"; sourceTree = "<group>"; };
+		9F69812D2E0BD54300D96D45 /* Focal watchOS Watch App */ = {isa = PBXFileSystemSynchronizedRootGroup; exceptions = (9FF175982E0F3FB700E054C8 /* PBXFileSystemSynchronizedBuildFileExceptionSet */, ); explicitFileTypes = {}; explicitFolders = (); path = "Focal watchOS Watch App"; sourceTree = "<group>"; };
 		9F69813B2E0BD54600D96D45 /* Focal watchOS Watch AppTests */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = "Focal watchOS Watch AppTests"; sourceTree = "<group>"; };
 		9F6981452E0BD54600D96D45 /* Focal watchOS Watch AppUITests */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = "Focal watchOS Watch AppUITests"; sourceTree = "<group>"; };
 /* End PBXFileSystemSynchronizedRootGroup section */
